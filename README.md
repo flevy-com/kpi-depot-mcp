@@ -1,5 +1,7 @@
 # KPI Depot MCP Server
 
+[![Listed on Glama](https://img.shields.io/badge/Glama-MCP_Connector-6e56cf)](https://glama.ai/mcp/connectors/com.kpidepot/kpi-depot)
+
 Connect Claude and other AI assistants to [KPI Depot](https://kpidepot.com): **20,000+ corporate KPIs** with definitions, formulas, common pitfalls, and improvement levers, plus **30,000+ source-attributed industry benchmarks** across 15 corporate functions and 150+ industries.
 
 > This is a **remote, hosted MCP server**. There is nothing to install or run from this repository; it documents the public endpoint.
@@ -47,6 +49,7 @@ https://kpidepot.com/mcp
 ## Links
 
 - Documentation: https://kpidepot.com/mcp
+- Glama listing: https://glama.ai/mcp/connectors/com.kpidepot/kpi-depot
 - Plans (full source-attributed data): https://kpidepot.com/plans
 - Privacy policy: https://kpidepot.com/privacy
 - Support: support@kpidepot.com
